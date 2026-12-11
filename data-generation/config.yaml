@@ -1,0 +1,20 @@
+metadata:
+  seed: 42
+  start_date: "2024-07-01"
+  end_date: "2025-06-30"
+
+tables:
+  MSTR_TIENDAS:
+    count: 150
+  MSTR_PROVEEDORES:
+    count: 800
+  MSTR_ARTICULOS:
+    count: 5000
+  CRM_MIEMBROS:
+    count: 50000
+  TRANS_VENTAS:
+    count: 1000000
+  INV_STOCK_DIARIO:
+    count: 750000
+  POST_DEVOLUCIONES:
+    count: 50000
