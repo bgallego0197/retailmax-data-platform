@@ -1,0 +1,24 @@
+# Entornos y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Secretos y datos generados
+.env
+data-generation/output/
+*.csv
+*.parquet
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.example.tfvars
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
