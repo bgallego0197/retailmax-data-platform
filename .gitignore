@@ -16,7 +16,6 @@ data-generation/output/
 .terraform/
 *.tfstate
 *.tfstate.*
-*.tfvars
 !*.example.tfvars
 
 # Sistema operativo
